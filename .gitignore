@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+models/
+screenshots/
+report.html
+data/student_performance.csv
+.env
+*.egg-info/
+dist/
+build/
