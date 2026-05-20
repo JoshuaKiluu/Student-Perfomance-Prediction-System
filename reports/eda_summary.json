@@ -1,0 +1,137 @@
+{
+  "rows_analyzed": 20000,
+  "columns": [
+    "student_id",
+    "weekly_self_study_hours",
+    "attendance_percentage",
+    "class_participation",
+    "total_score",
+    "grade"
+  ],
+  "memory_mb": 0.94,
+  "missing_values": {
+    "student_id": 0,
+    "weekly_self_study_hours": 0,
+    "attendance_percentage": 0,
+    "class_participation": 0,
+    "total_score": 0,
+    "grade": 0
+  },
+  "grade_distribution": {
+    "A": 11005,
+    "B": 5163,
+    "C": 2857,
+    "D": 856,
+    "F": 119
+  },
+  "numeric_summary": {
+    "weekly_self_study_hours": {
+      "count": 20000.0,
+      "mean": 15.024,
+      "std": 6.873,
+      "min": 0.0,
+      "25%": 10.2,
+      "50%": 15.0,
+      "75%": 19.6,
+      "max": 40.0
+    },
+    "attendance_percentage": {
+      "count": 20000.0,
+      "mean": 84.559,
+      "std": 9.459,
+      "min": 50.0,
+      "25%": 78.1,
+      "50%": 84.9,
+      "75%": 91.6,
+      "max": 100.0
+    },
+    "class_participation": {
+      "count": 20000.0,
+      "mean": 5.989,
+      "std": 1.957,
+      "min": 0.0,
+      "25%": 4.7,
+      "50%": 6.0,
+      "75%": 7.3,
+      "max": 10.0
+    },
+    "total_score": {
+      "count": 20000.0,
+      "mean": 84.401,
+      "std": 15.327,
+      "min": 19.3,
+      "25%": 73.9,
+      "50%": 87.6,
+      "75%": 100.0,
+      "max": 100.0
+    }
+  },
+  "correlation_matrix": {
+    "weekly_self_study_hours": {
+      "weekly_self_study_hours": 1.0,
+      "attendance_percentage": -0.008,
+      "class_participation": 0.005,
+      "total_score": 0.812,
+      "grade": -0.741
+    },
+    "attendance_percentage": {
+      "weekly_self_study_hours": -0.008,
+      "attendance_percentage": 1.0,
+      "class_participation": 0.001,
+      "total_score": -0.012,
+      "grade": 0.007
+    },
+    "class_participation": {
+      "weekly_self_study_hours": 0.005,
+      "attendance_percentage": 0.001,
+      "class_participation": 1.0,
+      "total_score": 0.003,
+      "grade": -0.005
+    },
+    "total_score": {
+      "weekly_self_study_hours": 0.812,
+      "attendance_percentage": -0.012,
+      "class_participation": 0.003,
+      "total_score": 1.0,
+      "grade": -0.951
+    },
+    "grade": {
+      "weekly_self_study_hours": -0.741,
+      "attendance_percentage": 0.007,
+      "class_participation": -0.005,
+      "total_score": -0.951,
+      "grade": 1.0
+    }
+  },
+  "outliers_iqr": [
+    {
+      "column": "weekly_self_study_hours",
+      "outlier_count": 85,
+      "outlier_pct": 0.42500000000000004,
+      "lower_bound": -3.900000000000004,
+      "upper_bound": 33.7
+    },
+    {
+      "column": "attendance_percentage",
+      "outlier_count": 67,
+      "outlier_pct": 0.335,
+      "lower_bound": 57.849999999999994,
+      "upper_bound": 111.85
+    },
+    {
+      "column": "class_participation",
+      "outlier_count": 102,
+      "outlier_pct": 0.51,
+      "lower_bound": 0.8000000000000007,
+      "upper_bound": 11.2
+    },
+    {
+      "column": "total_score",
+      "outlier_count": 35,
+      "outlier_pct": 0.17500000000000002,
+      "lower_bound": 34.750000000000014,
+      "upper_bound": 139.14999999999998
+    }
+  ],
+  "data_quality_score": 100.0
+}

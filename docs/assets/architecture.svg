@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="420" fill="url(#bg)" rx="12"/>
+  <text x="450" y="36" fill="#f8fafc" font-size="20" font-weight="700" text-anchor="middle">Student Performance Prediction System</text>
+  <!-- Data -->
+  <rect x="40" y="70" width="140" height="56" rx="8" fill="#334155" stroke="#64748b"/>
+  <text x="110" y="104" fill="#e2e8f0" font-size="13" text-anchor="middle">CSV Dataset</text>
+  <!-- Pipeline boxes -->
+  <rect x="220" y="60" width="120" height="44" rx="6" fill="#1e40af" stroke="#3b82f6"/>
+  <text x="280" y="87" fill="#fff" font-size="12" text-anchor="middle">Validation</text>
+  <rect x="220" y="120" width="120" height="44" rx="6" fill="#1e40af" stroke="#3b82f6"/>
+  <text x="280" y="147" fill="#fff" font-size="12" text-anchor="middle">Preprocessor</text>
+  <rect x="220" y="180" width="120" height="44" rx="6" fill="#1e40af" stroke="#3b82f6"/>
+  <text x="280" y="207" fill="#fff" font-size="12" text-anchor="middle">Random Forest</text>
+  <rect x="400" y="120" width="150" height="64" rx="8" fill="url(#accent)" stroke="#93c5fd"/>
+  <text x="475" y="148" fill="#fff" font-size="13" font-weight="600" text-anchor="middle">grade_classifier</text>
+  <text x="475" y="168" fill="#e0e7ff" font-size="11" text-anchor="middle">.joblib</text>
+  <!-- Services -->
+  <rect x="620" y="80" width="120" height="52" rx="8" fill="#059669" stroke="#34d399"/>
+  <text x="680" y="112" fill="#fff" font-size="13" text-anchor="middle">FastAPI</text>
+  <rect x="620" y="170" width="120" height="52" rx="8" fill="#dc2626" stroke="#f87171"/>
+  <text x="680" y="202" fill="#fff" font-size="13" text-anchor="middle">Streamlit</text>
+  <rect x="780" y="125" width="100" height="52" rx="8" fill="#475569" stroke="#94a3b8"/>
+  <text x="830" y="157" fill="#fff" font-size="12" text-anchor="middle">Docker</text>
+  <!-- Arrows -->
+  <path d="M180 98 L218 82" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M340 82 L398 140" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M340 152 L398 152" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M340 202 L398 170" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M550 140 L618 106" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M550 152 L618 196" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M740 106 L778 140" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M740 196 L778 160" stroke="#94a3b8" stroke-width="2" fill="none"/>
+  <path d="M680 132 L680 168" stroke="#60a5fa" stroke-width="2" stroke-dasharray="4" fill="none"/>
+  <text x="450" y="380" fill="#94a3b8" font-size="11" text-anchor="middle">CRISP-DM · MLOps · Portfolio Deployment Ready</text>
+</svg>
